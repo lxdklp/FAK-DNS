@@ -12886,7 +12886,6 @@
 [/awx1.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/awyerwu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/awyx.xyz/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ax1x.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ax2nc4.ren/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/axatp.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/axbsec.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -37217,7 +37216,6 @@
 [/globalnevs.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/globalpingbao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/globalscanner.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/globalsign.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/globalsigncdn.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/globalslb.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/globalso.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -92399,7 +92397,6 @@
 [/webmaster.me/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/webmulu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/webnovel.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/webnovel.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/webok.me/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/webok.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/webond.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -95209,7 +95206,6 @@
 [/www-jabuank-co-jp.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www-v1.dji.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.alphassl.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/www.bing.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.cdnetworks.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.cg/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.com.my/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -95221,7 +95217,6 @@
 [/www.gov.mo/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.htc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.lenovo.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/www.linkedin.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.redhat.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.skypixel.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/www.st.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -108399,7 +108394,6 @@
 [/zookingsoft.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zookparts.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zoolnasm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/zoom.us/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zoomerstudio.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zoomeye.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zoomla.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
