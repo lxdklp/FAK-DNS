@@ -86,7 +86,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/008n0l12145.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/008sport.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/009.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/009513.xyz/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/009y.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/00bx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/00cdn.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -849,7 +848,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/0ag8kg01470.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/0ape4t08268.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/0axoa626262.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/0b4xq91061.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/0b8ky116130.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/0bjasw18181.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/0bke7a16362.xin/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -2684,7 +2682,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/225image.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/225image.vip/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/226500.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/226531.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/226969.xyz/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/2280.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/2281wa.ren/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -3907,9 +3904,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/3dmjiasu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/3dmomoda.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/3dmxku.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/3dnew.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/3doe.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/3drrr.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/3dsjw.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/3dsnail.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/3dtakers.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -5009,7 +5004,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/51txapp.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51tys.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51tyty.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/51tz.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51u.co/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51uc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51usz.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -5398,7 +5392,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/52youpiao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/52youtu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/52youzai.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/52yq.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/52yushi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/52yuwan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/52ywan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -7313,7 +7306,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/86amsdy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/86bus.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/86crk.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/86ditu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/86dk.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/86eye.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/86fis.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -9516,7 +9508,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/aibiaomei.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aibiaow.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aibilun.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/aibll.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aibo123.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aiboce.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aiboco.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -9947,7 +9938,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/aitiancheng.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aitielu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aiting.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/aitists.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aitiyu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aitkcn.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aitntnews.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -10734,7 +10724,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/anda-cn.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/anda-tech.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/andaike.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/andakc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/andan.me/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/andazr.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/andcaifu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -13765,7 +13754,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/beijinghuafu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/beijinghuiyizhongxin.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/beijinglandbridge.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/beijingnongjiayuan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/beijingnorthstar.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/beijingrc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/beijingrc.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -14539,6 +14527,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/bingganqy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/binggo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/binghelengmei.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/bingimg.xyz/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bingjo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/binglai.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/binglanggu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -14678,7 +14667,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/biqugexs.la/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/biqugexsapp.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/biqugexsw.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/biqugezw.us/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/biqugg.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/biqugo.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/biqugu.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -16496,7 +16484,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/bwae.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bwangel.me/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bwave.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/bwbeer.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bwbot.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bwchinese.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bwcj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -19242,7 +19229,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/chengdun.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chengdurail.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chengduzhishang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/chenger0711.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chengezhao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chengfeilong.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chengfengboli.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -20354,7 +20340,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/chinasanbai.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chinasanc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chinasantian.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/chinasareview.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chinasatcom.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chinasbm-eet.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/chinasbm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -21185,7 +21170,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/cinsos.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cio360.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cioage.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/cioln.help/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ciomp-cggc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ciopharma.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ciotimes.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -21282,7 +21266,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/civilness.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/civiw.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ciweek.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ciweekforum.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ciweekly.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ciwei.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ciweimao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -22942,7 +22925,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/codechina.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/codecomeon.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/codedefault.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/codeeeee.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/codeflying.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/codeforge.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/codehy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -23567,7 +23549,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/cqcp.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cqcpt.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cqcrane.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/cqcsic.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cqcssk120.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cqcsskyy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cqcy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -26412,6 +26393,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/debaochina.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/deben.me/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/debian-cdn.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/debug.group/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/debug.moe/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/debugdump.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/debugo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -26528,7 +26510,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/delicacyup.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/delicloud.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/delilegal.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/delin-sh.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/delingkeji.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/delinklab.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/delishi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -27056,7 +27037,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/dianji007.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dianjianggame.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dianjiangrcw.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/dianjiangxin.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dianjihr.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dianjin123.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dianjinghu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -27973,7 +27953,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/dodo8.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dodobook.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dodoeasy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/dodoedu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dodoh5.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dodonecq.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dodonew.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -28585,7 +28564,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/drscrm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/drsmilehealth.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/drsrp.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/drstour.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/drtyf.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/drugadmin.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/drugfuture.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -29271,7 +29249,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/dzdvip.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dzemotor.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dzfc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/dzfjsm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dzfwjd.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dzgg.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dzglsb.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -29781,6 +29758,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/echo-isoftstone.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/echo188.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/echoing.tech/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/echooai.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/echoteen.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/echovelle.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/echu-cable.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -30146,7 +30124,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/egoint.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/egongzheng.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/egonlin.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/egooad.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/egood995.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/egoonet.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/egotops.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -30528,7 +30505,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/endurance-shinmaywa.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/enec.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/enelcn.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/energy-greenland.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/energy-root.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/energy-zj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/energychina.press/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -31790,7 +31766,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/fanruanclub.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fanryes.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fans35.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/fans8.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fanshicekong.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fanshigang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fanshui.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -31956,6 +31931,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/fayufaguo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fazhi12368.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fazhijx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/fazhipro.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fazz.fun/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fb32dc52302e6b9b.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fb56.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -32965,6 +32941,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/flash8.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/flash8f.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/flashcat.cloud/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/flashduty.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/flashgame163.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/flashgene.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/flashkrypton.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -33768,7 +33745,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/fujinotrade.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fujutec.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fuka.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/fukangjixie.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fukangqipai.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fukexie.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fulantv.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -34024,7 +34000,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/fxingw.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fxjia.shop/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fxkedu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/fxlbb.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fxlbl.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fxltsbl.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fxm.so/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -35890,7 +35865,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/giltbridge.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/giltworld.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gimcyun.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/gimhoy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gimmgimm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gimoo.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gimsh.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -36425,7 +36399,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/gobroadhealthcare-sh.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gobroadhealthcare.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gobyd.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/gocagola.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gocarjourney.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gocashback.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gocchina.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -36433,7 +36406,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/gocea.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/goclee.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gocn.vip/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/gocye.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/godaily.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/godasai.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/godbiao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -39782,7 +39754,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/gzdingjie.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gzdingyu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gzdingyue.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/gzdingyun.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gzdisheng.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gzdjy.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gzdli.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -41377,7 +41348,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/hb96369.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hb96568.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hbaas.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/hbad168.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hbaec.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hbafa.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hbafxh.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -43393,7 +43363,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/hlw1588.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hlwarp.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hlwidc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/hlwjnm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hlwwhy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hlxky.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hlxstipark.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -44374,6 +44343,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/houqinbao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/houqun.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/houquner.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/hourenlx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hourui-arch.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/house086.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/house178.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -44583,7 +44553,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/hrgsmz.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hrgxyy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hrhgstock.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/hrhuiyi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hrhy365.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hrintl.com.hk/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hrjkjt.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -46802,7 +46771,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/hzrc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hzrdjt.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hzredream.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/hzrib.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hzriyue.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hzrjjg.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hzrjkf.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -47221,7 +47189,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/ibox.art/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/iboxpay.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ibreader.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ibribery.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ibrilife.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ibroadlink.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ibruce.info/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -47513,7 +47480,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/idaima.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/idangyang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/idanpianji.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/idaocao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/idaotuo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/idasai.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/idatacube.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -48059,7 +48025,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/ijiangyin.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ijianji.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ijiaoxue.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ijiatv.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ijicai.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ijie.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ijiebao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -50806,7 +50771,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/jianshen8.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jianshiduo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jianshihui.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/jianshionline.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jianshu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jianshu.io/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jianshuapi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -52679,7 +52643,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/joywok.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/joyworkshop.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/joyy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/joyyan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/joyyang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/joyyinc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/joyyued.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -54775,7 +54738,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/kashen8.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/kashengauto.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/kasitesoft.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/kaslyju.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/kasscloud.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/kate-kanebo.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/katvr.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -55728,7 +55690,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/kolyun.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/komect.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/kometo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/kompasszdcom.site/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/konami.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/koncoo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/konekomoe.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -57884,7 +57845,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/lfwin.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lfx20.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lfxww.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/lfywood.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lfyx.ink/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lfyzjck.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lfzhaopin.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -58732,7 +58692,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/lisheng.gold/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lishengstone.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lishi-test.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/lishi6.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lishi7.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lishibu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lishichunqiu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -58809,7 +58768,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/liuchengguanli.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/liuchengtu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/liuchengtu.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/liuchenkeji.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/liuchuo.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/liudaoxiang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/liudatxt.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -60351,7 +60309,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/lxway.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lxwlcn.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lxxarq.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/lxxdyzx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lxxm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lxyai.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lxybaike.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -61363,7 +61320,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/marmot-cloud.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/maro6.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/marry5.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/mars-block.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/marshal-ceramics.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/marshotspot.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/marssenger.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -61976,7 +61932,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/meimingbao.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/meimingteng.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/meimingxuan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/meinali.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/meinenggas.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/meinenggou.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/meinv.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -62962,7 +62917,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/minxiwang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/minxue.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/minyukji.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/minyunit.cool/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/minz.press/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/minzu56.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/miooku.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -64726,7 +64680,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/nahuo9.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/naibabiji.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/naichabiao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/naideceas.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/naids.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/naifei.pro/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/naifenzhiku.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -67014,7 +66967,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/ns-china.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ns1.hk/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ns1011.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ns1666.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ns168.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ns222s.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ns365.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -69235,7 +69187,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/pg-leak.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/pg114.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/pg245348.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/pgbee.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/pgc.tv/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/pgcaststone.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/pgcog.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -70046,7 +69997,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/powerbeijing-ec.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/powerbeijing.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/powerbibbs.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/powercdn.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/powerchina-intl.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/powerchinaleasing.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/powerchinanewenergy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -70855,7 +70805,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/qcymall.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qcyoung.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qcyuns.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/qd-dy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qd-metro.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qd-weimob.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qd.ink/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -71499,6 +71448,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/qijiapay.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qijiayoudao.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qijilvxing.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/qijing.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qijishow.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qijishu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qijiyun.vip/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -72074,7 +72024,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/qlivewebrtc2.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qll-times.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qlmec.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/qlmf.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qlotc.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qlrc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qlrc114.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -72216,7 +72165,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/qq163.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qq190.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qq260.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/qq2tdd0xx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qq3366.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qq499.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qq52o.me/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -76363,7 +76311,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/sdyanbao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sdyftr.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sdyhne.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/sdyhqp.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sdyifeng.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sdyinshuachang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sdyizhibi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -78346,7 +78293,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/shortdramaop.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shortof.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shotnba.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/shou-qi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shoubaiart.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shoubanjiang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shoubaodan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -78561,7 +78507,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/shsz17.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shszsoft.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shtalentgroup.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/shtaoism.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shtazy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shtbi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shtdgj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -78603,7 +78548,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/shuaji.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shuajibao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shuajizhijia.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/shualian.work/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shuame.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shuang-feng.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/shuang-sen.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -79873,7 +79817,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/skyton123.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/skytv.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/skyue.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/skyw.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/skywalkeryacht.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/skywavewifi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/skywek.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -81589,7 +81532,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/sugon.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sugou.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/suguangxx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/sugwedding.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/suhergroup.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/suhuishou.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sui.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -82583,7 +82525,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/syrhkj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/syrinxchina.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/syrqgas.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/syrszs.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sys-ele.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sys321.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/syscan360.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -83398,7 +83339,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/szx-tencentclb.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/szx-tencentclb.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/szx-tencentclb.work/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/szx58.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/szxbbus.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/szxbjt.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/szxbyx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -83861,7 +83801,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/tanweime.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tanwuapp.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tanx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/tanxingfuli.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tanxinyu.work/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tanxuling.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tanyu.mobi/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -83934,7 +83873,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/taohhui.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taohua.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taohuaqizhi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/taohuazu.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taohuazu.pw/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taohui.pub/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taohuren.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -83982,7 +83920,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/taoshengtc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taoshouyou.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taoshu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/taoshuashua.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taoshudang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taosj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/taotao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -85222,7 +85159,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/thz56.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/thzab.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/thztv.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/thzu.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ti-solar.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ti0s.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tiamaes.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -85526,7 +85462,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/tiebaimg.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tiebanzi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tiebaobei.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/tiedan2019.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tiegu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tiejiang.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/tiejunmedia.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -88194,7 +88129,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/ukiea.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ukin-tech.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ukingtech.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ukluhu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ukonline2000.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ukoo.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ukosgolfcart.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -88435,7 +88369,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/unsedu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/unsemi.com.tw/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/unshan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/unsuv.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/unwtonews.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/unyx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/unzg.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -88470,7 +88403,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/up135.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/up360.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/up368.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/up37.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/up4dev.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/up62.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/up71.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -92172,7 +92104,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/wifenxiao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wifi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wifi188.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/wifi33.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wifi6667.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wifi8.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wifiapi.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -93847,7 +93778,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/wxsswgs.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wxsteed.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wxstratos.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/wxstztg.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wxsxxj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wxsywater.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wxsyyxh.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -94455,6 +94385,7 @@ https://dns.lxdklp.top:4443/dns-query
 [/xcxwo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xcxymw.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xcxzww.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/xcyaigc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xcyg.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xczhmzb.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xczhsh.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -95396,7 +95327,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/xiaoweirobot.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaowenan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaowiba.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xiaowm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaowuwl.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoxia.vip/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoxiang.club/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -95419,7 +95349,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/xiaoxintoutiao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoxintuku.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoxiong360.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xiaoxiongjita.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoxiongmeishu.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoxiongxitong.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoxiongyouhao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -96223,7 +96152,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/xinyueclub.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xinyuefei.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xinyuehealth.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xinyuejiaxiao.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xinyueseo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xinyuevod.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xinyuhole.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -96953,7 +96881,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/xn--fiqx7ci2whnj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--fjq5py34j65v.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--glr604k.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xn--gmq22ktps713c.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--gmq64zxnt8llcrb.xn--6qq986b3xl/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--gmq65d2wksq4b0bt.xn--czr694b/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--gmqr9gdtrhuf56g.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -97119,11 +97046,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/xopenbeta.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xorlink.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xorpay.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xoso13.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xoso57.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xoso64.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xoso94.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xoso96.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xoss.co/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xox717.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xox848.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -97565,7 +97487,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/xuewangzhan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xuewangzhan.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xueweigui.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xueweijiema.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xuewennet.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xuexb.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xuexi.la/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -97629,7 +97550,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/xueyou.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xuezeshi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xuezhangbb.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xuezhao.space/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xuezhiyou.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xuezhouyi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xufa315.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -98931,7 +98851,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/ycool.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycpack.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycpec.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ycphkj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycpsy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycpw1chbvb.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycqfw.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -98960,7 +98879,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/yctxrj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycty.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yculblog.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ycur.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycwalker.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycwb.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ycwljt.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -101469,7 +101387,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/yqfoodec.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yqfxw.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yqh.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/yqh1969.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yqh5.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yqhlm.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yqjtgs.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -101568,7 +101485,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/ysext.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ysfog.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ysgfood.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ysghh.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ysgtg.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yshoufa.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yshp.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -102804,7 +102720,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/yxtvg.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yxuankeji.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yxun.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/yxwg21lyyn.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yxwh5.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yxwic.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yxwsgame.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -102840,7 +102755,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/yy845.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yy960.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yyaotec.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/yyarea.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yyblly.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yybnet.net/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yybox.cc/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -103116,7 +103030,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/yzx0771.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yzxdyrmyy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yzxw.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/yzxxfzy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yzy-gx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yzygo.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/yzyhyy.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -104132,7 +104045,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/zhangrunnan.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhangsenhao.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhangshangtong.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/zhangshengrong.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhangshi.org/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhangshuchang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhangtaiwuye.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -105450,7 +105362,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/zhuwang360.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhuwona.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhuxian.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/zhuxianfei.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhuxiaobang.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhuxuezi.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhuye.kim/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -107765,7 +107676,6 @@ https://dns.lxdklp.top:4443/dns-query
 [/zzwljc.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zzwonder.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zzwqqx.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/zzwro.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zzwwiidd.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zzwzj.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zzxca.com/]https://doh.pub/dns-query https://dns.alidns.com/dns-query
